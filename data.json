@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 2:05pm",
+    "lastUpdated": "Sunday @ 2:20pm",
     "currentWeek": "Week 12"
   },
   "hall_of_fame": [
@@ -6909,11 +6909,11 @@
           "game": "NO @ CIN",
           "date": "2026-11-29T18:00Z",
           "winner": null,
-          "status": "End of Period",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "3",
           "homeScore": "12",
-          "awayPCT": "13.049999999999997",
-          "homePCT": "86.95"
+          "awayPCT": "4.549999999999997",
+          "homePCT": "95.45"
         },
         {
           "id": "401873088",
@@ -6947,8 +6947,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "20",
           "homeScore": "23",
-          "awayPCT": "38.470000000000006",
-          "homePCT": "61.529999999999994"
+          "awayPCT": "40.36",
+          "homePCT": "59.64"
         },
         {
           "id": "401873089",
@@ -6981,9 +6981,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "17",
-          "homeScore": "3",
-          "awayPCT": "91.09",
-          "homePCT": "8.91"
+          "homeScore": "6",
+          "awayPCT": "90.48",
+          "homePCT": "9.520000000000001"
         },
         {
           "id": "401873084",
@@ -7017,8 +7017,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "14",
           "homeScore": "14",
-          "awayPCT": "33.39",
-          "homePCT": "66.61"
+          "awayPCT": "23.22999999999999",
+          "homePCT": "76.77000000000001"
         },
         {
           "id": "401873090",
@@ -7052,8 +7052,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "17",
           "homeScore": "31",
-          "awayPCT": "2.230000000000004",
-          "homePCT": "97.77"
+          "awayPCT": "3.019999999999996",
+          "homePCT": "96.98"
         },
         {
           "id": "401873085",
@@ -7086,9 +7086,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "20",
-          "homeScore": "6",
-          "awayPCT": "67.83",
-          "homePCT": "32.17"
+          "homeScore": "13",
+          "awayPCT": "80.2",
+          "homePCT": "19.8"
         },
         {
           "id": "401873093",
