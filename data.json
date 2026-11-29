@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 5:35pm",
+    "lastUpdated": "Sunday @ 5:50pm",
     "currentWeek": "Week 12"
   },
   "hall_of_fame": [
@@ -7155,10 +7155,10 @@
           "date": "2026-11-29T21:25Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "10",
+          "awayScore": "24",
           "homeScore": "7",
-          "awayPCT": "70.77",
-          "homePCT": "29.23"
+          "awayPCT": "99.65",
+          "homePCT": "0.35000000000000003"
         },
         {
           "id": "401873091",
@@ -7191,9 +7191,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "17",
-          "homeScore": "3",
-          "awayPCT": "89.66",
-          "homePCT": "10.34"
+          "homeScore": "10",
+          "awayPCT": "82.11",
+          "homePCT": "17.89"
         },
         {
           "id": "401873086",
