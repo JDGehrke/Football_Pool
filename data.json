@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 8:35pm",
+    "lastUpdated": "Monday @ 8:40pm",
     "currentWeek": "Week 12"
   },
   "hall_of_fame": [
@@ -7262,15 +7262,15 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "17",
           "homeScore": "0",
-          "awayPCT": "87.6",
-          "homePCT": "12.4"
+          "awayPCT": "80.19",
+          "homePCT": "19.81"
         }
       ],
       "tiebreaker": {
         "game": "CAR @ TB",
         "status": "\ud83d\udd34 Live \ud83d\udd34",
         "period": 2,
-        "clock": "0:53",
+        "clock": "0:21",
         "winner": null,
         "vegasTotal": 43.5,
         "actualTotalScore": 17,
