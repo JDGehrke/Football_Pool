@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Wednesday @ 8:55am",
+    "lastUpdated": "Wednesday @ 9:10am",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7374,12 +7374,15 @@
           "picks": {
             "BETHANY": "KC",
             "JEN": "KC",
+            "KENNY": "LAR",
             "DEVIN": "LAR",
             "MADDIE": "KC",
+            "LYDIA": "KC",
             "EMILY": "KC",
             "KAREN": "KC",
             "NICK": "LAR",
             "KENZIE": "LAR",
+            "WESLEY": "KC",
             "HENNIE": "LAR",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7389,11 +7392,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "KC @ LAR",
           "date": "2026-12-04T01:15Z",
@@ -7409,12 +7409,15 @@
           "picks": {
             "BETHANY": "DET",
             "JEN": "DET",
+            "KENNY": "DET",
             "DEVIN": "ATL",
             "MADDIE": "ATL",
+            "LYDIA": "DET",
             "EMILY": "DET",
             "KAREN": "DET",
             "NICK": "DET",
             "KENZIE": "DET",
+            "WESLEY": "ATL",
             "HENNIE": "DET",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7424,11 +7427,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "DET @ ATL",
           "date": "2026-12-06T18:00Z",
@@ -7444,12 +7444,15 @@
           "picks": {
             "BETHANY": "CHI",
             "JEN": "CHI",
+            "KENNY": "JAX",
             "DEVIN": "JAX",
             "MADDIE": "JAX",
+            "LYDIA": "CHI",
             "EMILY": "CHI",
             "KAREN": "JAX",
             "NICK": "CHI",
             "KENZIE": "CHI",
+            "WESLEY": "JAX",
             "HENNIE": "JAX",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7459,11 +7462,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "JAX @ CHI",
           "date": "2026-12-06T18:00Z",
@@ -7479,12 +7479,15 @@
           "picks": {
             "BETHANY": "CIN",
             "JEN": "CIN",
+            "KENNY": "CIN",
             "DEVIN": "CIN",
             "MADDIE": "CIN",
+            "LYDIA": "CLE",
             "EMILY": "CIN",
             "KAREN": "CIN",
             "NICK": "CIN",
             "KENZIE": "CIN",
+            "WESLEY": "CIN",
             "HENNIE": "CIN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7494,11 +7497,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "CIN @ CLE",
           "date": "2026-12-06T18:00Z",
@@ -7514,12 +7514,15 @@
           "picks": {
             "BETHANY": "WSH",
             "JEN": "WSH",
+            "KENNY": "WSH",
             "DEVIN": "WSH",
             "MADDIE": "WSH",
+            "LYDIA": "WSH",
             "EMILY": "WSH",
             "KAREN": "WSH",
             "NICK": "WSH",
             "KENZIE": "WSH",
+            "WESLEY": "TEN",
             "HENNIE": "WSH",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7529,11 +7532,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "WSH @ TEN",
           "date": "2026-12-06T18:00Z",
@@ -7549,12 +7549,15 @@
           "picks": {
             "BETHANY": "GB",
             "JEN": "GB",
+            "KENNY": "GB",
             "DEVIN": "GB",
             "MADDIE": "GB",
+            "LYDIA": "GB",
             "EMILY": "GB",
             "KAREN": "GB",
             "NICK": "GB",
             "KENZIE": "GB",
+            "WESLEY": "GB",
             "HENNIE": "GB",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7564,11 +7567,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "GB @ NO",
           "date": "2026-12-06T18:00Z",
@@ -7584,12 +7584,15 @@
           "picks": {
             "BETHANY": "SF",
             "JEN": "SF",
+            "KENNY": "SF",
             "DEVIN": "NYG",
             "MADDIE": "SF",
+            "LYDIA": "NYG",
             "EMILY": "SF",
             "KAREN": "SF",
             "NICK": "SF",
             "KENZIE": "SF",
+            "WESLEY": "SF",
             "HENNIE": "SF",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7599,11 +7602,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "SF @ NYG",
           "date": "2026-12-06T18:00Z",
@@ -7619,12 +7619,15 @@
           "picks": {
             "BETHANY": "TB",
             "JEN": "TB",
+            "KENNY": "TB",
             "DEVIN": "LAC",
             "MADDIE": "TB",
+            "LYDIA": "LAC",
             "EMILY": "LAC",
             "KAREN": "TB",
             "NICK": "TB",
             "KENZIE": "TB",
+            "WESLEY": "TB",
             "HENNIE": "TB",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7634,11 +7637,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "LAC @ TB",
           "date": "2026-12-06T18:00Z",
@@ -7654,12 +7654,15 @@
           "picks": {
             "BETHANY": "DEN",
             "JEN": "DEN",
+            "KENNY": "DEN",
             "DEVIN": "MIA",
             "MADDIE": "DEN",
+            "LYDIA": "DEN",
             "EMILY": "DEN",
             "KAREN": "DEN",
             "NICK": "DEN",
             "KENZIE": "DEN",
+            "WESLEY": "MIA",
             "HENNIE": "DEN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7669,11 +7672,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "MIA @ DEN",
           "date": "2026-12-06T21:05Z",
@@ -7689,12 +7689,15 @@
           "picks": {
             "BETHANY": "PHI",
             "JEN": "PHI",
+            "KENNY": "ARI",
             "DEVIN": "PHI",
             "MADDIE": "PHI",
+            "LYDIA": "ARI",
             "EMILY": "ARI",
             "KAREN": "PHI",
             "NICK": "PHI",
             "KENZIE": "PHI",
+            "WESLEY": "PHI",
             "HENNIE": "PHI",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7704,11 +7707,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "PHI @ ARI",
           "date": "2026-12-06T21:05Z",
@@ -7724,12 +7724,15 @@
           "picks": {
             "BETHANY": "MIN",
             "JEN": "MIN",
+            "KENNY": "CAR",
             "DEVIN": "CAR",
             "MADDIE": "MIN",
+            "LYDIA": "MIN",
             "EMILY": "MIN",
             "KAREN": "MIN",
             "NICK": "MIN",
             "KENZIE": "MIN",
+            "WESLEY": "CAR",
             "HENNIE": "MIN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7739,11 +7742,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "CAR @ MIN",
           "date": "2026-12-06T21:25Z",
@@ -7759,12 +7759,15 @@
           "picks": {
             "BETHANY": "BUF",
             "JEN": "BUF",
+            "KENNY": "BUF",
             "DEVIN": "BUF",
             "MADDIE": "BUF",
+            "LYDIA": "BUF",
             "EMILY": "BUF",
             "KAREN": "BUF",
             "NICK": "BUF",
             "KENZIE": "BUF",
+            "WESLEY": "NE",
             "HENNIE": "BUF",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7774,11 +7777,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "BUF @ NE",
           "date": "2026-12-06T21:25Z",
@@ -7794,12 +7794,15 @@
           "picks": {
             "BETHANY": "HOU",
             "JEN": "PIT",
+            "KENNY": "HOU",
             "DEVIN": "PIT",
             "MADDIE": "PIT",
+            "LYDIA": "PIT",
             "EMILY": "PIT",
             "KAREN": "PIT",
             "NICK": "PIT",
             "KENZIE": "PIT",
+            "WESLEY": "PIT",
             "HENNIE": "PIT",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7809,11 +7812,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "HOU @ PIT",
           "date": "2026-12-07T01:20Z",
@@ -7829,12 +7829,15 @@
           "picks": {
             "BETHANY": "DAL",
             "JEN": "SEA",
+            "KENNY": "DAL",
             "DEVIN": "SEA",
             "MADDIE": "SEA",
+            "LYDIA": "DAL",
             "EMILY": "SEA",
             "KAREN": "SEA",
             "NICK": "DAL",
             "KENZIE": "SEA",
+            "WESLEY": "SEA",
             "HENNIE": "SEA",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
@@ -7844,11 +7847,8 @@
             "HUNTER": "\u2014",
             "JIM": "\u2014",
             "JORDAN": "\u2014",
-            "KENNY": "\u2014",
-            "LYDIA": "\u2014",
             "RICK": "\u2014",
-            "TONY": "\u2014",
-            "WESLEY": "\u2014"
+            "TONY": "\u2014"
           },
           "game": "DAL @ SEA",
           "date": "2026-12-08T01:15Z",
@@ -7926,16 +7926,16 @@
             "predictedTotal": 41
           },
           "KENNY": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "DAL",
+            "predictedTotal": 69
           },
           "KENZIE": {
             "winner": "SEA",
             "predictedTotal": 57
           },
           "LYDIA": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "DAL",
+            "predictedTotal": 60
           },
           "MADDIE": {
             "winner": "SEA",
@@ -7954,8 +7954,8 @@
             "predictedTotal": "\u2014"
           },
           "WESLEY": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 67
           }
         }
       }
