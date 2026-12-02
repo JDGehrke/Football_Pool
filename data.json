@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Wednesday @ 9:10am",
+    "lastUpdated": "Wednesday @ 9:25am",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7373,6 +7373,7 @@
           "id": "401873096",
           "picks": {
             "BETHANY": "KC",
+            "BRANDON": "KC",
             "JEN": "KC",
             "KENNY": "LAR",
             "DEVIN": "LAR",
@@ -7386,7 +7387,6 @@
             "HENNIE": "LAR",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7408,6 +7408,7 @@
           "id": "401873098",
           "picks": {
             "BETHANY": "DET",
+            "BRANDON": "DET",
             "JEN": "DET",
             "KENNY": "DET",
             "DEVIN": "ATL",
@@ -7421,7 +7422,6 @@
             "HENNIE": "DET",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7443,6 +7443,7 @@
           "id": "401873100",
           "picks": {
             "BETHANY": "CHI",
+            "BRANDON": "CHI",
             "JEN": "CHI",
             "KENNY": "JAX",
             "DEVIN": "JAX",
@@ -7456,7 +7457,6 @@
             "HENNIE": "JAX",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7478,6 +7478,7 @@
           "id": "401873097",
           "picks": {
             "BETHANY": "CIN",
+            "BRANDON": "CIN",
             "JEN": "CIN",
             "KENNY": "CIN",
             "DEVIN": "CIN",
@@ -7491,7 +7492,6 @@
             "HENNIE": "CIN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7513,6 +7513,7 @@
           "id": "401873102",
           "picks": {
             "BETHANY": "WSH",
+            "BRANDON": "WSH",
             "JEN": "WSH",
             "KENNY": "WSH",
             "DEVIN": "WSH",
@@ -7526,7 +7527,6 @@
             "HENNIE": "WSH",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7548,6 +7548,7 @@
           "id": "401873099",
           "picks": {
             "BETHANY": "GB",
+            "BRANDON": "GB",
             "JEN": "GB",
             "KENNY": "GB",
             "DEVIN": "GB",
@@ -7561,7 +7562,6 @@
             "HENNIE": "GB",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7583,6 +7583,7 @@
           "id": "401873095",
           "picks": {
             "BETHANY": "SF",
+            "BRANDON": "SF",
             "JEN": "SF",
             "KENNY": "SF",
             "DEVIN": "NYG",
@@ -7596,7 +7597,6 @@
             "HENNIE": "SF",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7618,6 +7618,7 @@
           "id": "401873101",
           "picks": {
             "BETHANY": "TB",
+            "BRANDON": "TB",
             "JEN": "TB",
             "KENNY": "TB",
             "DEVIN": "LAC",
@@ -7631,7 +7632,6 @@
             "HENNIE": "TB",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7653,6 +7653,7 @@
           "id": "401873103",
           "picks": {
             "BETHANY": "DEN",
+            "BRANDON": "DEN",
             "JEN": "DEN",
             "KENNY": "DEN",
             "DEVIN": "MIA",
@@ -7666,7 +7667,6 @@
             "HENNIE": "DEN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7688,6 +7688,7 @@
           "id": "401873104",
           "picks": {
             "BETHANY": "PHI",
+            "BRANDON": "PHI",
             "JEN": "PHI",
             "KENNY": "ARI",
             "DEVIN": "PHI",
@@ -7701,7 +7702,6 @@
             "HENNIE": "PHI",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7723,6 +7723,7 @@
           "id": "401873106",
           "picks": {
             "BETHANY": "MIN",
+            "BRANDON": "MIN",
             "JEN": "MIN",
             "KENNY": "CAR",
             "DEVIN": "CAR",
@@ -7736,7 +7737,6 @@
             "HENNIE": "MIN",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7758,6 +7758,7 @@
           "id": "401873105",
           "picks": {
             "BETHANY": "BUF",
+            "BRANDON": "BUF",
             "JEN": "BUF",
             "KENNY": "BUF",
             "DEVIN": "BUF",
@@ -7771,7 +7772,6 @@
             "HENNIE": "BUF",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7793,6 +7793,7 @@
           "id": "401873107",
           "picks": {
             "BETHANY": "HOU",
+            "BRANDON": "HOU",
             "JEN": "PIT",
             "KENNY": "HOU",
             "DEVIN": "PIT",
@@ -7806,7 +7807,6 @@
             "HENNIE": "PIT",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7828,6 +7828,7 @@
           "id": "401873108",
           "picks": {
             "BETHANY": "DAL",
+            "BRANDON": "SEA",
             "JEN": "SEA",
             "KENNY": "DAL",
             "DEVIN": "SEA",
@@ -7841,7 +7842,6 @@
             "HENNIE": "SEA",
             "ANDI": "\u2014",
             "AUSTIN": "\u2014",
-            "BRANDON": "\u2014",
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
@@ -7882,8 +7882,8 @@
             "predictedTotal": 44
           },
           "BRANDON": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 61
           },
           "DAN": {
             "winner": "\u2014",
