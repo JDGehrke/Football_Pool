@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Thursday @ 5:05pm",
+    "lastUpdated": "Thursday @ 5:20pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7376,6 +7376,7 @@
             "BETHANY": "KC",
             "HUNTER": "KC",
             "BRANDON": "KC",
+            "DAN": "LAR",
             "JIM": "KC",
             "JEN": "KC",
             "KENNY": "LAR",
@@ -7390,7 +7391,6 @@
             "KENZIE": "LAR",
             "WESLEY": "KC",
             "HENNIE": "LAR",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7411,6 +7411,7 @@
             "BETHANY": "DET",
             "HUNTER": "DET",
             "BRANDON": "DET",
+            "DAN": "DET",
             "JIM": "DET",
             "JEN": "DET",
             "KENNY": "DET",
@@ -7425,7 +7426,6 @@
             "KENZIE": "DET",
             "WESLEY": "ATL",
             "HENNIE": "DET",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7446,6 +7446,7 @@
             "BETHANY": "CHI",
             "HUNTER": "CHI",
             "BRANDON": "CHI",
+            "DAN": "CHI",
             "JIM": "JAX",
             "JEN": "CHI",
             "KENNY": "JAX",
@@ -7460,7 +7461,6 @@
             "KENZIE": "CHI",
             "WESLEY": "JAX",
             "HENNIE": "JAX",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7481,6 +7481,7 @@
             "BETHANY": "CIN",
             "HUNTER": "CIN",
             "BRANDON": "CIN",
+            "DAN": "CIN",
             "JIM": "CIN",
             "JEN": "CIN",
             "KENNY": "CIN",
@@ -7495,7 +7496,6 @@
             "KENZIE": "CIN",
             "WESLEY": "CIN",
             "HENNIE": "CIN",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7516,6 +7516,7 @@
             "BETHANY": "WSH",
             "HUNTER": "WSH",
             "BRANDON": "WSH",
+            "DAN": "WSH",
             "JIM": "WSH",
             "JEN": "WSH",
             "KENNY": "WSH",
@@ -7530,7 +7531,6 @@
             "KENZIE": "WSH",
             "WESLEY": "TEN",
             "HENNIE": "WSH",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7551,6 +7551,7 @@
             "BETHANY": "GB",
             "HUNTER": "GB",
             "BRANDON": "GB",
+            "DAN": "GB",
             "JIM": "GB",
             "JEN": "GB",
             "KENNY": "GB",
@@ -7565,7 +7566,6 @@
             "KENZIE": "GB",
             "WESLEY": "GB",
             "HENNIE": "GB",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7586,6 +7586,7 @@
             "BETHANY": "SF",
             "HUNTER": "SF",
             "BRANDON": "SF",
+            "DAN": "SF",
             "JIM": "SF",
             "JEN": "SF",
             "KENNY": "SF",
@@ -7600,7 +7601,6 @@
             "KENZIE": "SF",
             "WESLEY": "SF",
             "HENNIE": "SF",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7621,6 +7621,7 @@
             "BETHANY": "TB",
             "HUNTER": "TB",
             "BRANDON": "TB",
+            "DAN": "TB",
             "JIM": "LAC",
             "JEN": "TB",
             "KENNY": "TB",
@@ -7635,7 +7636,6 @@
             "KENZIE": "TB",
             "WESLEY": "TB",
             "HENNIE": "TB",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7656,6 +7656,7 @@
             "BETHANY": "DEN",
             "HUNTER": "DEN",
             "BRANDON": "DEN",
+            "DAN": "DEN",
             "JIM": "DEN",
             "JEN": "DEN",
             "KENNY": "DEN",
@@ -7670,7 +7671,6 @@
             "KENZIE": "DEN",
             "WESLEY": "MIA",
             "HENNIE": "DEN",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7691,6 +7691,7 @@
             "BETHANY": "PHI",
             "HUNTER": "PHI",
             "BRANDON": "PHI",
+            "DAN": "ARI",
             "JIM": "PHI",
             "JEN": "PHI",
             "KENNY": "ARI",
@@ -7705,7 +7706,6 @@
             "KENZIE": "PHI",
             "WESLEY": "PHI",
             "HENNIE": "PHI",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7726,6 +7726,7 @@
             "BETHANY": "MIN",
             "HUNTER": "MIN",
             "BRANDON": "MIN",
+            "DAN": "MIN",
             "JIM": "MIN",
             "JEN": "MIN",
             "KENNY": "CAR",
@@ -7740,7 +7741,6 @@
             "KENZIE": "MIN",
             "WESLEY": "CAR",
             "HENNIE": "MIN",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7761,6 +7761,7 @@
             "BETHANY": "BUF",
             "HUNTER": "BUF",
             "BRANDON": "BUF",
+            "DAN": "BUF",
             "JIM": "BUF",
             "JEN": "BUF",
             "KENNY": "BUF",
@@ -7775,7 +7776,6 @@
             "KENZIE": "BUF",
             "WESLEY": "NE",
             "HENNIE": "BUF",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7796,6 +7796,7 @@
             "BETHANY": "HOU",
             "HUNTER": "PIT",
             "BRANDON": "HOU",
+            "DAN": "HOU",
             "JIM": "PIT",
             "JEN": "PIT",
             "KENNY": "HOU",
@@ -7810,7 +7811,6 @@
             "KENZIE": "PIT",
             "WESLEY": "PIT",
             "HENNIE": "PIT",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7831,6 +7831,7 @@
             "BETHANY": "DAL",
             "HUNTER": "SEA",
             "BRANDON": "SEA",
+            "DAN": "SEA",
             "JIM": "SEA",
             "JEN": "SEA",
             "KENNY": "DAL",
@@ -7845,7 +7846,6 @@
             "KENZIE": "SEA",
             "WESLEY": "SEA",
             "HENNIE": "SEA",
-            "DAN": "\u2014",
             "ELLY": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7886,8 +7886,8 @@
             "predictedTotal": 61
           },
           "DAN": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 43
           },
           "DEVIN": {
             "winner": "SEA",
