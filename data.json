@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Wednesday @ 6:40pm",
+    "lastUpdated": "Wednesday @ 6:55pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7374,6 +7374,7 @@
           "picks": {
             "BETHANY": "KC",
             "BRANDON": "KC",
+            "JIM": "KC",
             "JEN": "KC",
             "KENNY": "LAR",
             "DEVIN": "LAR",
@@ -7390,7 +7391,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7409,6 +7409,7 @@
           "picks": {
             "BETHANY": "DET",
             "BRANDON": "DET",
+            "JIM": "DET",
             "JEN": "DET",
             "KENNY": "DET",
             "DEVIN": "ATL",
@@ -7425,7 +7426,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7444,6 +7444,7 @@
           "picks": {
             "BETHANY": "CHI",
             "BRANDON": "CHI",
+            "JIM": "JAX",
             "JEN": "CHI",
             "KENNY": "JAX",
             "DEVIN": "JAX",
@@ -7460,7 +7461,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7479,6 +7479,7 @@
           "picks": {
             "BETHANY": "CIN",
             "BRANDON": "CIN",
+            "JIM": "CIN",
             "JEN": "CIN",
             "KENNY": "CIN",
             "DEVIN": "CIN",
@@ -7495,7 +7496,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7514,6 +7514,7 @@
           "picks": {
             "BETHANY": "WSH",
             "BRANDON": "WSH",
+            "JIM": "WSH",
             "JEN": "WSH",
             "KENNY": "WSH",
             "DEVIN": "WSH",
@@ -7530,7 +7531,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7549,6 +7549,7 @@
           "picks": {
             "BETHANY": "GB",
             "BRANDON": "GB",
+            "JIM": "GB",
             "JEN": "GB",
             "KENNY": "GB",
             "DEVIN": "GB",
@@ -7565,7 +7566,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7584,6 +7584,7 @@
           "picks": {
             "BETHANY": "SF",
             "BRANDON": "SF",
+            "JIM": "SF",
             "JEN": "SF",
             "KENNY": "SF",
             "DEVIN": "NYG",
@@ -7600,7 +7601,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7619,6 +7619,7 @@
           "picks": {
             "BETHANY": "TB",
             "BRANDON": "TB",
+            "JIM": "LAC",
             "JEN": "TB",
             "KENNY": "TB",
             "DEVIN": "LAC",
@@ -7635,7 +7636,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7654,6 +7654,7 @@
           "picks": {
             "BETHANY": "DEN",
             "BRANDON": "DEN",
+            "JIM": "DEN",
             "JEN": "DEN",
             "KENNY": "DEN",
             "DEVIN": "MIA",
@@ -7670,7 +7671,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7689,6 +7689,7 @@
           "picks": {
             "BETHANY": "PHI",
             "BRANDON": "PHI",
+            "JIM": "PHI",
             "JEN": "PHI",
             "KENNY": "ARI",
             "DEVIN": "PHI",
@@ -7705,7 +7706,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7724,6 +7724,7 @@
           "picks": {
             "BETHANY": "MIN",
             "BRANDON": "MIN",
+            "JIM": "MIN",
             "JEN": "MIN",
             "KENNY": "CAR",
             "DEVIN": "CAR",
@@ -7740,7 +7741,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7759,6 +7759,7 @@
           "picks": {
             "BETHANY": "BUF",
             "BRANDON": "BUF",
+            "JIM": "BUF",
             "JEN": "BUF",
             "KENNY": "BUF",
             "DEVIN": "BUF",
@@ -7775,7 +7776,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7794,6 +7794,7 @@
           "picks": {
             "BETHANY": "HOU",
             "BRANDON": "HOU",
+            "JIM": "PIT",
             "JEN": "PIT",
             "KENNY": "HOU",
             "DEVIN": "PIT",
@@ -7810,7 +7811,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7829,6 +7829,7 @@
           "picks": {
             "BETHANY": "DAL",
             "BRANDON": "SEA",
+            "JIM": "SEA",
             "JEN": "SEA",
             "KENNY": "DAL",
             "DEVIN": "SEA",
@@ -7845,7 +7846,6 @@
             "DAN": "\u2014",
             "ELLY": "\u2014",
             "HUNTER": "\u2014",
-            "JIM": "\u2014",
             "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
@@ -7914,8 +7914,8 @@
             "predictedTotal": 32
           },
           "JIM": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 41
           },
           "JORDAN": {
             "winner": "\u2014",
