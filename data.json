@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Thursday @ 3:20pm",
+    "lastUpdated": "Thursday @ 3:35pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7372,7 +7372,9 @@
         {
           "id": "401873096",
           "picks": {
+            "JORDAN": "LAR",
             "BETHANY": "KC",
+            "HUNTER": "KC",
             "BRANDON": "KC",
             "JIM": "KC",
             "JEN": "KC",
@@ -7390,8 +7392,6 @@
             "HENNIE": "LAR",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7407,7 +7407,9 @@
         {
           "id": "401873098",
           "picks": {
+            "JORDAN": "DET",
             "BETHANY": "DET",
+            "HUNTER": "DET",
             "BRANDON": "DET",
             "JIM": "DET",
             "JEN": "DET",
@@ -7425,8 +7427,6 @@
             "HENNIE": "DET",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7442,7 +7442,9 @@
         {
           "id": "401873100",
           "picks": {
+            "JORDAN": "CHI",
             "BETHANY": "CHI",
+            "HUNTER": "CHI",
             "BRANDON": "CHI",
             "JIM": "JAX",
             "JEN": "CHI",
@@ -7460,8 +7462,6 @@
             "HENNIE": "JAX",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7477,7 +7477,9 @@
         {
           "id": "401873097",
           "picks": {
+            "JORDAN": "CIN",
             "BETHANY": "CIN",
+            "HUNTER": "CIN",
             "BRANDON": "CIN",
             "JIM": "CIN",
             "JEN": "CIN",
@@ -7495,8 +7497,6 @@
             "HENNIE": "CIN",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7512,7 +7512,9 @@
         {
           "id": "401873102",
           "picks": {
+            "JORDAN": "WSH",
             "BETHANY": "WSH",
+            "HUNTER": "WSH",
             "BRANDON": "WSH",
             "JIM": "WSH",
             "JEN": "WSH",
@@ -7530,8 +7532,6 @@
             "HENNIE": "WSH",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7547,7 +7547,9 @@
         {
           "id": "401873099",
           "picks": {
+            "JORDAN": "GB",
             "BETHANY": "GB",
+            "HUNTER": "GB",
             "BRANDON": "GB",
             "JIM": "GB",
             "JEN": "GB",
@@ -7565,8 +7567,6 @@
             "HENNIE": "GB",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7582,7 +7582,9 @@
         {
           "id": "401873095",
           "picks": {
+            "JORDAN": "SF",
             "BETHANY": "SF",
+            "HUNTER": "SF",
             "BRANDON": "SF",
             "JIM": "SF",
             "JEN": "SF",
@@ -7600,8 +7602,6 @@
             "HENNIE": "SF",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7617,7 +7617,9 @@
         {
           "id": "401873101",
           "picks": {
+            "JORDAN": "TB",
             "BETHANY": "TB",
+            "HUNTER": "TB",
             "BRANDON": "TB",
             "JIM": "LAC",
             "JEN": "TB",
@@ -7635,8 +7637,6 @@
             "HENNIE": "TB",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7652,7 +7652,9 @@
         {
           "id": "401873103",
           "picks": {
+            "JORDAN": "DEN",
             "BETHANY": "DEN",
+            "HUNTER": "DEN",
             "BRANDON": "DEN",
             "JIM": "DEN",
             "JEN": "DEN",
@@ -7670,8 +7672,6 @@
             "HENNIE": "DEN",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7687,7 +7687,9 @@
         {
           "id": "401873104",
           "picks": {
+            "JORDAN": "PHI",
             "BETHANY": "PHI",
+            "HUNTER": "PHI",
             "BRANDON": "PHI",
             "JIM": "PHI",
             "JEN": "PHI",
@@ -7705,8 +7707,6 @@
             "HENNIE": "PHI",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7722,7 +7722,9 @@
         {
           "id": "401873106",
           "picks": {
+            "JORDAN": "MIN",
             "BETHANY": "MIN",
+            "HUNTER": "MIN",
             "BRANDON": "MIN",
             "JIM": "MIN",
             "JEN": "MIN",
@@ -7740,8 +7742,6 @@
             "HENNIE": "MIN",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7757,7 +7757,9 @@
         {
           "id": "401873105",
           "picks": {
+            "JORDAN": "BUF",
             "BETHANY": "BUF",
+            "HUNTER": "BUF",
             "BRANDON": "BUF",
             "JIM": "BUF",
             "JEN": "BUF",
@@ -7775,8 +7777,6 @@
             "HENNIE": "BUF",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7792,7 +7792,9 @@
         {
           "id": "401873107",
           "picks": {
+            "JORDAN": "HOU",
             "BETHANY": "HOU",
+            "HUNTER": "PIT",
             "BRANDON": "HOU",
             "JIM": "PIT",
             "JEN": "PIT",
@@ -7810,8 +7812,6 @@
             "HENNIE": "PIT",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7827,7 +7827,9 @@
         {
           "id": "401873108",
           "picks": {
+            "JORDAN": "SEA",
             "BETHANY": "DAL",
+            "HUNTER": "SEA",
             "BRANDON": "SEA",
             "JIM": "SEA",
             "JEN": "SEA",
@@ -7845,8 +7847,6 @@
             "HENNIE": "SEA",
             "DAN": "\u2014",
             "ELLY": "\u2014",
-            "HUNTER": "\u2014",
-            "JORDAN": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014"
           },
@@ -7906,8 +7906,8 @@
             "predictedTotal": 69
           },
           "HUNTER": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 58
           },
           "JEN": {
             "winner": "SEA",
@@ -7918,8 +7918,8 @@
             "predictedTotal": 41
           },
           "JORDAN": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "SEA",
+            "predictedTotal": 57
           },
           "KAREN": {
             "winner": "SEA",
