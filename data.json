@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 5:35pm",
+    "lastUpdated": "Sunday @ 5:50pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7679,7 +7679,7 @@
           "date": "2026-12-06T21:05Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "3",
+          "awayScore": "10",
           "homeScore": "41",
           "awayPCT": "0.09999999999999432",
           "homePCT": "99.9"
@@ -7715,9 +7715,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "38",
-          "homeScore": "27",
-          "awayPCT": "92.88",
-          "homePCT": "7.12"
+          "homeScore": "30",
+          "awayPCT": "87.78",
+          "homePCT": "12.22"
         },
         {
           "id": "401873106",
@@ -7749,10 +7749,10 @@
           "date": "2026-12-06T21:25Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "3",
-          "homeScore": "26",
-          "awayPCT": "1.4699999999999989",
-          "homePCT": "98.53"
+          "awayScore": "11",
+          "homeScore": "27",
+          "awayPCT": "1.5700000000000074",
+          "homePCT": "98.42999999999999"
         },
         {
           "id": "401873105",
@@ -7786,8 +7786,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "17",
           "homeScore": "23",
-          "awayPCT": "45.16",
-          "homePCT": "54.84"
+          "awayPCT": "50.89",
+          "homePCT": "49.11"
         },
         {
           "id": "401873107",
