@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 5:05pm",
+    "lastUpdated": "Sunday @ 5:20pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7680,9 +7680,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "3",
-          "homeScore": "27",
-          "awayPCT": "0.14999999999999147",
-          "homePCT": "99.85000000000001"
+          "homeScore": "34",
+          "awayPCT": "0.09999999999999432",
+          "homePCT": "99.9"
         },
         {
           "id": "401873104",
@@ -7714,10 +7714,10 @@
           "date": "2026-12-06T21:05Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "28",
-          "homeScore": "20",
-          "awayPCT": "86.44",
-          "homePCT": "13.56"
+          "awayScore": "35",
+          "homeScore": "27",
+          "awayPCT": "86.62",
+          "homePCT": "13.38"
         },
         {
           "id": "401873106",
@@ -7748,11 +7748,11 @@
           "game": "CAR @ MIN",
           "date": "2026-12-06T21:25Z",
           "winner": null,
-          "status": "Halftime",
-          "awayScore": "0",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "awayScore": "3",
           "homeScore": "20",
-          "awayPCT": "2.759999999999991",
-          "homePCT": "97.24000000000001"
+          "awayPCT": "4.320000000000007",
+          "homePCT": "95.67999999999999"
         },
         {
           "id": "401873105",
@@ -7783,11 +7783,11 @@
           "game": "BUF @ NE",
           "date": "2026-12-06T21:25Z",
           "winner": null,
-          "status": "Halftime",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
-          "homeScore": "20",
-          "awayPCT": "42.83",
-          "homePCT": "57.17"
+          "homeScore": "23",
+          "awayPCT": "27.290000000000006",
+          "homePCT": "72.71"
         },
         {
           "id": "401873107",
