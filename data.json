@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 7:20pm",
+    "lastUpdated": "Sunday @ 7:35pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7818,11 +7818,11 @@
           "game": "HOU @ PIT",
           "date": "2026-12-07T01:20Z",
           "winner": null,
-          "status": "Scheduled",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "46.6",
-          "homePCT": "53"
+          "awayPCT": "45.660000000000004",
+          "homePCT": "54.339999999999996"
         },
         {
           "id": "401873108",
