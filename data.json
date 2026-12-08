@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 7:45pm",
+    "lastUpdated": "Monday @ 7:50pm",
     "currentWeek": "Week 13"
   },
   "hall_of_fame": [
@@ -7856,15 +7856,15 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
           "homeScore": "7",
-          "awayPCT": "44.87",
-          "homePCT": "55.13"
+          "awayPCT": "35.22",
+          "homePCT": "64.78"
         }
       ],
       "tiebreaker": {
         "game": "DAL @ SEA",
         "status": "\ud83d\udd34 Live \ud83d\udd34",
         "period": 1,
-        "clock": "4:13",
+        "clock": "0:52",
         "winner": null,
         "vegasTotal": 61.5,
         "actualTotalScore": 17,
