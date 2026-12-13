@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 4:20pm",
+    "lastUpdated": "Sunday @ 4:35pm",
     "currentWeek": "Week 14"
   },
   "hall_of_fame": [
@@ -8342,11 +8342,11 @@
           "game": "LAC @ LV",
           "date": "2026-12-13T21:05Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "21",
           "homeScore": "6",
-          "awayPCT": "89.2",
-          "homePCT": "10.8"
+          "awayPCT": "92.51",
+          "homePCT": "7.489999999999999"
         },
         {
           "id": "401873120",
@@ -8380,8 +8380,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "6",
           "homeScore": "14",
-          "awayPCT": "20.409999999999997",
-          "homePCT": "79.59"
+          "awayPCT": "13.180000000000007",
+          "homePCT": "86.82"
         },
         {
           "id": "401873121",
@@ -8415,8 +8415,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "7",
           "homeScore": "10",
-          "awayPCT": "18.340000000000003",
-          "homePCT": "81.66"
+          "awayPCT": "14.670000000000002",
+          "homePCT": "85.33"
         },
         {
           "id": "401873122",
