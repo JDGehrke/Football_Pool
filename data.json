@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 5:05pm",
+    "lastUpdated": "Sunday @ 5:20pm",
     "currentWeek": "Week 14"
   },
   "hall_of_fame": [
@@ -8343,10 +8343,10 @@
           "date": "2026-12-13T21:05Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "21",
-          "homeScore": "9",
-          "awayPCT": "89.56",
-          "homePCT": "10.440000000000001"
+          "awayScore": "27",
+          "homeScore": "12",
+          "awayPCT": "96.97",
+          "homePCT": "3.0300000000000002"
         },
         {
           "id": "401873120",
@@ -8380,8 +8380,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "6",
           "homeScore": "24",
-          "awayPCT": "1.990000000000009",
-          "homePCT": "98.00999999999999"
+          "awayPCT": "5.6299999999999955",
+          "homePCT": "94.37"
         },
         {
           "id": "401873121",
@@ -8412,11 +8412,11 @@
           "game": "NYG @ SEA",
           "date": "2026-12-13T21:25Z",
           "winner": null,
-          "status": "Halftime",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
-          "homeScore": "17",
-          "awayPCT": "13.819999999999993",
-          "homePCT": "86.18"
+          "homeScore": "24",
+          "awayPCT": "3.519999999999996",
+          "homePCT": "96.48"
         },
         {
           "id": "401873122",
