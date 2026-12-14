@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 10:35pm",
+    "lastUpdated": "Sunday @ 10:50pm",
     "currentWeek": "Week 14"
   },
   "hall_of_fame": [
@@ -8446,12 +8446,12 @@
           },
           "game": "BUF @ GB",
           "date": "2026-12-14T01:20Z",
-          "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "34",
+          "winner": "BUF",
+          "status": "Final",
+          "awayScore": "40",
           "homeScore": "37",
-          "awayPCT": "78.3",
-          "homePCT": "21.7"
+          "awayPCT": "100.0",
+          "homePCT": "0.0"
         },
         {
           "id": "401873123",
