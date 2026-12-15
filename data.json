@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 7:40pm",
+    "lastUpdated": "Monday @ 7:41pm",
     "currentWeek": "Week 14"
   },
   "hall_of_fame": [
@@ -7971,6 +7971,7 @@
             "NICK": "MIN",
             "EMILY": "NE",
             "KENNY": "NE",
+            "KENZIE": "MIN",
             "HUNTER": "MIN",
             "JEN": "MIN",
             "JORDAN": "MIN",
@@ -7986,8 +7987,7 @@
             "DAN": "MIN",
             "AUSTIN": "MIN",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "MIN @ NE",
           "date": "2026-12-11T01:15Z",
@@ -8006,6 +8006,7 @@
             "NICK": "KC",
             "EMILY": "CIN",
             "KENNY": "CIN",
+            "KENZIE": "CIN",
             "HUNTER": "KC",
             "JEN": "CIN",
             "JORDAN": "KC",
@@ -8021,8 +8022,7 @@
             "DAN": "KC",
             "AUSTIN": "CIN",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "KC @ CIN",
           "date": "2026-12-13T18:00Z",
@@ -8041,6 +8041,7 @@
             "NICK": "CLE",
             "EMILY": "CLE",
             "KENNY": "CLE",
+            "KENZIE": "CLE",
             "HUNTER": "CLE",
             "JEN": "CLE",
             "JORDAN": "CLE",
@@ -8056,8 +8057,7 @@
             "DAN": "CLE",
             "AUSTIN": "CLE",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "ATL @ CLE",
           "date": "2026-12-13T18:00Z",
@@ -8076,6 +8076,7 @@
             "NICK": "DET",
             "EMILY": "DET",
             "KENNY": "DET",
+            "KENZIE": "DET",
             "HUNTER": "DET",
             "JEN": "DET",
             "JORDAN": "DET",
@@ -8091,8 +8092,7 @@
             "DAN": "DET",
             "AUSTIN": "TEN",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "TEN @ DET",
           "date": "2026-12-13T18:00Z",
@@ -8111,6 +8111,7 @@
             "NICK": "CHI",
             "EMILY": "MIA",
             "KENNY": "MIA",
+            "KENZIE": "CHI",
             "HUNTER": "CHI",
             "JEN": "CHI",
             "JORDAN": "CHI",
@@ -8126,8 +8127,7 @@
             "DAN": "CHI",
             "AUSTIN": "CHI",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "CHI @ MIA",
           "date": "2026-12-13T18:00Z",
@@ -8146,6 +8146,7 @@
             "NICK": "DEN",
             "EMILY": "DEN",
             "KENNY": "DEN",
+            "KENZIE": "DEN",
             "HUNTER": "DEN",
             "JEN": "DEN",
             "JORDAN": "DEN",
@@ -8161,8 +8162,7 @@
             "DAN": "DEN",
             "AUSTIN": "DEN",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "DEN @ NYJ",
           "date": "2026-12-13T18:00Z",
@@ -8181,6 +8181,7 @@
             "NICK": "PHI",
             "EMILY": "IND",
             "KENNY": "IND",
+            "KENZIE": "PHI",
             "HUNTER": "PHI",
             "JEN": "PHI",
             "JORDAN": "PHI",
@@ -8196,8 +8197,7 @@
             "DAN": "PHI",
             "AUSTIN": "PHI",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "IND @ PHI",
           "date": "2026-12-13T18:00Z",
@@ -8216,6 +8216,7 @@
             "NICK": "HOU",
             "EMILY": "WSH",
             "KENNY": "WSH",
+            "KENZIE": "HOU",
             "HUNTER": "HOU",
             "JEN": "WSH",
             "JORDAN": "WSH",
@@ -8231,8 +8232,7 @@
             "DAN": "HOU",
             "AUSTIN": "HOU",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "HOU @ WSH",
           "date": "2026-12-13T18:00Z",
@@ -8251,6 +8251,7 @@
             "NICK": "CAR",
             "EMILY": "CAR",
             "KENNY": "CAR",
+            "KENZIE": "CAR",
             "HUNTER": "CAR",
             "JEN": "CAR",
             "JORDAN": "CAR",
@@ -8266,8 +8267,7 @@
             "DAN": "CAR",
             "AUSTIN": "CAR",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "NO @ CAR",
           "date": "2026-12-13T18:00Z",
@@ -8286,6 +8286,7 @@
             "NICK": "BAL",
             "EMILY": "TB",
             "KENNY": "TB",
+            "KENZIE": "BAL",
             "HUNTER": "BAL",
             "JEN": "BAL",
             "JORDAN": "TB",
@@ -8301,8 +8302,7 @@
             "DAN": "TB",
             "AUSTIN": "BAL",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "TB @ BAL",
           "date": "2026-12-13T18:00Z",
@@ -8321,6 +8321,7 @@
             "NICK": "LV",
             "EMILY": "LAC",
             "KENNY": "LV",
+            "KENZIE": "LV",
             "HUNTER": "LV",
             "JEN": "LV",
             "JORDAN": "LAC",
@@ -8336,8 +8337,7 @@
             "DAN": "LV",
             "AUSTIN": "LV",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "LAC @ LV",
           "date": "2026-12-13T21:05Z",
@@ -8356,6 +8356,7 @@
             "NICK": "SF",
             "EMILY": "SF",
             "KENNY": "SF",
+            "KENZIE": "SF",
             "HUNTER": "SF",
             "JEN": "SF",
             "JORDAN": "SF",
@@ -8371,8 +8372,7 @@
             "DAN": "SF",
             "AUSTIN": "SF",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "LAR @ SF",
           "date": "2026-12-13T21:25Z",
@@ -8391,6 +8391,7 @@
             "NICK": "SEA",
             "EMILY": "SEA",
             "KENNY": "NYG",
+            "KENZIE": "SEA",
             "HUNTER": "SEA",
             "JEN": "SEA",
             "JORDAN": "SEA",
@@ -8406,8 +8407,7 @@
             "DAN": "SEA",
             "AUSTIN": "SEA",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "NYG @ SEA",
           "date": "2026-12-13T21:25Z",
@@ -8426,6 +8426,7 @@
             "NICK": "BUF",
             "EMILY": "GB",
             "KENNY": "GB",
+            "KENZIE": "BUF",
             "HUNTER": "GB",
             "JEN": "BUF",
             "JORDAN": "BUF",
@@ -8441,8 +8442,7 @@
             "DAN": "BUF",
             "AUSTIN": "BUF",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "BUF @ GB",
           "date": "2026-12-14T01:20Z",
@@ -8461,6 +8461,7 @@
             "NICK": "JAX",
             "EMILY": "PIT",
             "KENNY": "JAX",
+            "KENZIE": "PIT",
             "HUNTER": "JAX",
             "JEN": "JAX",
             "JORDAN": "JAX",
@@ -8476,8 +8477,7 @@
             "DAN": "JAX",
             "AUSTIN": "JAX",
             "ELLY": "\u2014",
-            "HENNIE": "\u2014",
-            "KENZIE": "\u2014"
+            "HENNIE": "\u2014"
           },
           "game": "PIT @ JAX",
           "date": "2026-12-15T01:15Z",
@@ -8485,15 +8485,15 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "3",
           "homeScore": "0",
-          "awayPCT": "39.690000000000005",
-          "homePCT": "60.309999999999995"
+          "awayPCT": "38.43",
+          "homePCT": "61.57"
         }
       ],
       "tiebreaker": {
         "game": "PIT @ JAX",
         "status": "\ud83d\udd34 Live \ud83d\udd34",
         "period": 1,
-        "clock": "7:05",
+        "clock": "7:00",
         "winner": null,
         "vegasTotal": 34.5,
         "actualTotalScore": 3,
@@ -8559,8 +8559,8 @@
             "predictedTotal": 69
           },
           "KENZIE": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "PIT",
+            "predictedTotal": 41
           },
           "LYDIA": {
             "winner": "PIT",
