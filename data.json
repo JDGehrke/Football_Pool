@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 8:15pm",
+    "lastUpdated": "Monday @ 8:20pm",
     "currentWeek": "Week 14"
   },
   "hall_of_fame": [
@@ -8484,19 +8484,19 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "6",
-          "homeScore": "3",
-          "awayPCT": "32.33",
-          "homePCT": "67.67"
+          "homeScore": "10",
+          "awayPCT": "25.819999999999993",
+          "homePCT": "74.18"
         }
       ],
       "tiebreaker": {
         "game": "PIT @ JAX",
         "status": "\ud83d\udd34 Live \ud83d\udd34",
         "period": 2,
-        "clock": "7:40",
+        "clock": "6:39",
         "winner": null,
         "vegasTotal": null,
-        "actualTotalScore": 9,
+        "actualTotalScore": 16,
         "picks": {
           "ANDI": {
             "winner": "JAX",
