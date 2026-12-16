@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Tuesday @ 7:25pm",
+    "lastUpdated": "Tuesday @ 7:40pm",
     "currentWeek": "Week 15"
   },
   "hall_of_fame": [
@@ -8596,6 +8596,7 @@
           "id": "401873124",
           "picks": {
             "KAREN": "SF",
+            "NICK": "SF",
             "EMILY": "LAC",
             "ELLY": "SF",
             "MADDIE": "SF",
@@ -8613,7 +8614,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8631,6 +8631,7 @@
           "id": "401873125",
           "picks": {
             "KAREN": "SEA",
+            "NICK": "SEA",
             "EMILY": "SEA",
             "ELLY": "SEA",
             "MADDIE": "SEA",
@@ -8648,7 +8649,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8666,6 +8666,7 @@
           "id": "401873126",
           "picks": {
             "KAREN": "BUF",
+            "NICK": "BUF",
             "EMILY": "BUF",
             "ELLY": "BUF",
             "MADDIE": "BUF",
@@ -8683,7 +8684,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8701,6 +8701,7 @@
           "id": "401873133",
           "picks": {
             "KAREN": "GB",
+            "NICK": "GB",
             "EMILY": "GB",
             "ELLY": "GB",
             "MADDIE": "GB",
@@ -8718,7 +8719,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8736,6 +8736,7 @@
           "id": "401873131",
           "picks": {
             "KAREN": "IND",
+            "NICK": "IND",
             "EMILY": "TEN",
             "ELLY": "IND",
             "MADDIE": "IND",
@@ -8753,7 +8754,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8771,6 +8771,7 @@
           "id": "401873130",
           "picks": {
             "KAREN": "NYG",
+            "NICK": "NYG",
             "EMILY": "CLE",
             "ELLY": "CLE",
             "MADDIE": "NYG",
@@ -8788,7 +8789,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8806,6 +8806,7 @@
           "id": "401873128",
           "picks": {
             "KAREN": "PIT",
+            "NICK": "PIT",
             "EMILY": "PIT",
             "ELLY": "PIT",
             "MADDIE": "PIT",
@@ -8823,7 +8824,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8841,6 +8841,7 @@
           "id": "401873134",
           "picks": {
             "KAREN": "TB",
+            "NICK": "TB",
             "EMILY": "TB",
             "ELLY": "TB",
             "MADDIE": "TB",
@@ -8858,7 +8859,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8876,6 +8876,7 @@
           "id": "401873127",
           "picks": {
             "KAREN": "WSH",
+            "NICK": "WSH",
             "EMILY": "WSH",
             "ELLY": "WSH",
             "MADDIE": "WSH",
@@ -8893,7 +8894,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8911,6 +8911,7 @@
           "id": "401873129",
           "picks": {
             "KAREN": "CAR",
+            "NICK": "CIN",
             "EMILY": "CIN",
             "ELLY": "CIN",
             "MADDIE": "CAR",
@@ -8928,7 +8929,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8946,6 +8946,7 @@
           "id": "401873132",
           "picks": {
             "KAREN": "JAX",
+            "NICK": "JAX",
             "EMILY": "JAX",
             "ELLY": "JAX",
             "MADDIE": "HOU",
@@ -8963,7 +8964,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -8981,6 +8981,7 @@
           "id": "401873135",
           "picks": {
             "KAREN": "ARI",
+            "NICK": "NYJ",
             "EMILY": "ARI",
             "ELLY": "ARI",
             "MADDIE": "NYJ",
@@ -8998,7 +8999,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9016,6 +9016,7 @@
           "id": "401873137",
           "picks": {
             "KAREN": "DEN",
+            "NICK": "DEN",
             "EMILY": "DEN",
             "ELLY": "DEN",
             "MADDIE": "DEN",
@@ -9033,7 +9034,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9051,6 +9051,7 @@
           "id": "401873136",
           "picks": {
             "KAREN": "LAR",
+            "NICK": "LAR",
             "EMILY": "LAR",
             "ELLY": "LAR",
             "MADDIE": "LAR",
@@ -9068,7 +9069,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9086,6 +9086,7 @@
           "id": "401873138",
           "picks": {
             "KAREN": "MIN",
+            "NICK": "DET",
             "EMILY": "DET",
             "ELLY": "DET",
             "MADDIE": "MIN",
@@ -9103,7 +9104,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9121,6 +9121,7 @@
           "id": "401873139",
           "picks": {
             "KAREN": "KC",
+            "NICK": "KC",
             "EMILY": "NE",
             "ELLY": "KC",
             "MADDIE": "KC",
@@ -9138,7 +9139,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9235,8 +9235,8 @@
             "predictedTotal": 39
           },
           "NICK": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "KC",
+            "predictedTotal": 44
           },
           "RICK": {
             "winner": "\u2014",
