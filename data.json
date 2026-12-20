@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 4:20pm",
+    "lastUpdated": "Sunday @ 4:35pm",
     "currentWeek": "Week 15"
   },
   "hall_of_fame": [
@@ -9006,11 +9006,11 @@
           "game": "NYJ @ ARI",
           "date": "2026-12-20T21:05Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "17",
           "homeScore": "0",
-          "awayPCT": "92.94",
-          "homePCT": "7.06"
+          "awayPCT": "94.44",
+          "homePCT": "5.56"
         },
         {
           "id": "401873137",
@@ -9042,10 +9042,10 @@
           "date": "2026-12-20T21:25Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "10",
-          "homeScore": "10",
-          "awayPCT": "75.31",
-          "homePCT": "24.69"
+          "awayScore": "16",
+          "homeScore": "13",
+          "awayPCT": "83.9",
+          "homePCT": "16.1"
         },
         {
           "id": "401873136",
@@ -9079,8 +9079,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "6",
           "homeScore": "7",
-          "awayPCT": "34.379999999999995",
-          "homePCT": "65.62"
+          "awayPCT": "46.26",
+          "homePCT": "53.74"
         },
         {
           "id": "401873138",
