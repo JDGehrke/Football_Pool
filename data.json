@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 1:05pm",
+    "lastUpdated": "Sunday @ 1:20pm",
     "currentWeek": "Week 15"
   },
   "hall_of_fame": [
@@ -8728,9 +8728,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "7",
-          "homeScore": "7",
-          "awayPCT": "20.409999999999997",
-          "homePCT": "79.59"
+          "homeScore": "14",
+          "awayPCT": "9.0",
+          "homePCT": "91.0"
         },
         {
           "id": "401873131",
@@ -8763,9 +8763,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "0",
-          "homeScore": "17",
-          "awayPCT": "12.72999999999999",
-          "homePCT": "87.27000000000001"
+          "homeScore": "20",
+          "awayPCT": "9.209999999999994",
+          "homePCT": "90.79"
         },
         {
           "id": "401873130",
@@ -8799,8 +8799,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
           "homeScore": "0",
-          "awayPCT": "70.33",
-          "homePCT": "29.67"
+          "awayPCT": "74.08",
+          "homePCT": "25.919999999999998"
         },
         {
           "id": "401873128",
@@ -8832,10 +8832,10 @@
           "date": "2026-12-20T18:00Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "0",
+          "awayScore": "7",
           "homeScore": "3",
-          "awayPCT": "29.28",
-          "homePCT": "70.72"
+          "awayPCT": "41.75",
+          "homePCT": "58.25"
         },
         {
           "id": "401873134",
@@ -8868,9 +8868,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "3",
-          "homeScore": "7",
-          "awayPCT": "16.28",
-          "homePCT": "83.72"
+          "homeScore": "10",
+          "awayPCT": "14.200000000000003",
+          "homePCT": "85.8"
         },
         {
           "id": "401873127",
@@ -8901,11 +8901,11 @@
           "game": "ATL @ WSH",
           "date": "2026-12-20T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "0",
           "homeScore": "7",
-          "awayPCT": "12.72999999999999",
-          "homePCT": "87.27000000000001"
+          "awayPCT": "13.849999999999994",
+          "homePCT": "86.15"
         },
         {
           "id": "401873129",
@@ -8938,9 +8938,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
-          "homeScore": "17",
-          "awayPCT": "40.53",
-          "homePCT": "59.47"
+          "homeScore": "24",
+          "awayPCT": "18.22",
+          "homePCT": "81.78"
         },
         {
           "id": "401873132",
@@ -8972,10 +8972,10 @@
           "date": "2026-12-20T18:00Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "3",
+          "awayScore": "6",
           "homeScore": "0",
-          "awayPCT": "47.370000000000005",
-          "homePCT": "52.629999999999995"
+          "awayPCT": "46.61",
+          "homePCT": "53.39"
         },
         {
           "id": "401873135",
