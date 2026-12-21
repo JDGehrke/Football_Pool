@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 6:20pm",
+    "lastUpdated": "Sunday @ 6:29pm",
     "currentWeek": "Week 15"
   },
   "hall_of_fame": [
@@ -9040,12 +9040,12 @@
           },
           "game": "DEN @ LV",
           "date": "2026-12-20T21:25Z",
-          "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "24",
+          "winner": "DEN",
+          "status": "Final",
+          "awayScore": "31",
           "homeScore": "30",
-          "awayPCT": "22.269999999999996",
-          "homePCT": "77.73"
+          "awayPCT": "100.0",
+          "homePCT": "0.0"
         },
         {
           "id": "401873136",
@@ -9075,12 +9075,12 @@
           },
           "game": "DAL @ LAR",
           "date": "2026-12-20T21:25Z",
-          "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "winner": "LAR",
+          "status": "Final",
           "awayScore": "23",
           "homeScore": "30",
-          "awayPCT": "0.09999999999999432",
-          "homePCT": "99.9"
+          "awayPCT": "0.0",
+          "homePCT": "100.0"
         },
         {
           "id": "401873138",
