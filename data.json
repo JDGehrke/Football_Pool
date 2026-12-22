@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Tuesday @ 10:25am",
+    "lastUpdated": "Tuesday @ 10:40am",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9261,8 +9261,8 @@
           "picks": {
             "MADDIE": "HOU",
             "DEVIN": "PHI",
+            "AUSTIN": "HOU",
             "ANDI": "HOU",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9296,8 +9296,8 @@
           "picks": {
             "MADDIE": "GB",
             "DEVIN": "GB",
+            "AUSTIN": "CHI",
             "ANDI": "CHI",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9331,8 +9331,8 @@
           "picks": {
             "MADDIE": "DEN",
             "DEVIN": "DEN",
+            "AUSTIN": "BUF",
             "ANDI": "BUF",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9366,8 +9366,8 @@
           "picks": {
             "MADDIE": "SEA",
             "DEVIN": "SEA",
+            "AUSTIN": "SEA",
             "ANDI": "SEA",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9401,8 +9401,8 @@
           "picks": {
             "MADDIE": "CIN",
             "DEVIN": "CIN",
+            "AUSTIN": "CIN",
             "ANDI": "CIN",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9436,8 +9436,8 @@
           "picks": {
             "MADDIE": "MIN",
             "DEVIN": "MIN",
+            "AUSTIN": "MIN",
             "ANDI": "MIN",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9471,8 +9471,8 @@
           "picks": {
             "MADDIE": "TB",
             "DEVIN": "ATL",
+            "AUSTIN": "TB",
             "ANDI": "ATL",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9506,8 +9506,8 @@
           "picks": {
             "MADDIE": "LAC",
             "DEVIN": "MIA",
+            "AUSTIN": "LAC",
             "ANDI": "MIA",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9541,8 +9541,8 @@
           "picks": {
             "MADDIE": "NO",
             "DEVIN": "ARI",
+            "AUSTIN": "ARI",
             "ANDI": "NO",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9576,8 +9576,8 @@
           "picks": {
             "MADDIE": "NYJ",
             "DEVIN": "NYJ",
+            "AUSTIN": "NE",
             "ANDI": "NE",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9611,8 +9611,8 @@
           "picks": {
             "MADDIE": "PIT",
             "DEVIN": "CAR",
+            "AUSTIN": "CAR",
             "ANDI": "PIT",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9646,8 +9646,8 @@
           "picks": {
             "MADDIE": "BAL",
             "DEVIN": "BAL",
+            "AUSTIN": "BAL",
             "ANDI": "CLE",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9681,8 +9681,8 @@
           "picks": {
             "MADDIE": "TEN",
             "DEVIN": "LV",
+            "AUSTIN": "LV",
             "ANDI": "LV",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9716,8 +9716,8 @@
           "picks": {
             "MADDIE": "KC",
             "DEVIN": "SF",
+            "AUSTIN": "SF",
             "ANDI": "SF",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9751,8 +9751,8 @@
           "picks": {
             "MADDIE": "JAX",
             "DEVIN": "JAX",
+            "AUSTIN": "JAX",
             "ANDI": "JAX",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9786,8 +9786,8 @@
           "picks": {
             "MADDIE": "NYG",
             "DEVIN": "DET",
+            "AUSTIN": "DET",
             "ANDI": "DET",
-            "AUSTIN": "\u2014",
             "BETHANY": "\u2014",
             "BRANDON": "\u2014",
             "DAN": "\u2014",
@@ -9831,8 +9831,8 @@
             "predictedTotal": 52
           },
           "AUSTIN": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "DET",
+            "predictedTotal": 45
           },
           "BETHANY": {
             "winner": "\u2014",
