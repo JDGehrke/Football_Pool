@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 7:55pm",
+    "lastUpdated": "Monday @ 8:00pm",
     "currentWeek": "Week 15"
   },
   "hall_of_fame": [
@@ -9149,15 +9149,15 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "10",
           "homeScore": "7",
-          "awayPCT": "22.430000000000007",
-          "homePCT": "77.57"
+          "awayPCT": "19.83",
+          "homePCT": "80.17"
         }
       ],
       "tiebreaker": {
         "game": "NE @ KC",
         "status": "\ud83d\udd34 Live \ud83d\udd34",
         "period": 2,
-        "clock": "13:28",
+        "clock": "11:52",
         "winner": null,
         "vegasTotal": 44.5,
         "actualTotalScore": 17,
