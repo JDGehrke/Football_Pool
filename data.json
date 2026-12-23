@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Tuesday @ 4:10pm",
+    "lastUpdated": "Tuesday @ 10:49pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9264,6 +9264,7 @@
             "JEN": "PHI",
             "EMILY": "HOU",
             "AUSTIN": "HOU",
+            "NICK": "HOU",
             "BETHANY": "HOU",
             "ANDI": "HOU",
             "BRANDON": "\u2014",
@@ -9277,7 +9278,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9299,6 +9299,7 @@
             "JEN": "CHI",
             "EMILY": "CHI",
             "AUSTIN": "CHI",
+            "NICK": "GB",
             "BETHANY": "CHI",
             "ANDI": "CHI",
             "BRANDON": "\u2014",
@@ -9312,7 +9313,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9334,6 +9334,7 @@
             "JEN": "BUF",
             "EMILY": "DEN",
             "AUSTIN": "BUF",
+            "NICK": "BUF",
             "BETHANY": "BUF",
             "ANDI": "BUF",
             "BRANDON": "\u2014",
@@ -9347,7 +9348,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9369,6 +9369,7 @@
             "JEN": "SEA",
             "EMILY": "SEA",
             "AUSTIN": "SEA",
+            "NICK": "LAR",
             "BETHANY": "SEA",
             "ANDI": "SEA",
             "BRANDON": "\u2014",
@@ -9382,7 +9383,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9404,6 +9404,7 @@
             "JEN": "CIN",
             "EMILY": "CIN",
             "AUSTIN": "CIN",
+            "NICK": "CIN",
             "BETHANY": "CIN",
             "ANDI": "CIN",
             "BRANDON": "\u2014",
@@ -9417,7 +9418,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9439,6 +9439,7 @@
             "JEN": "MIN",
             "EMILY": "MIN",
             "AUSTIN": "MIN",
+            "NICK": "MIN",
             "BETHANY": "MIN",
             "ANDI": "MIN",
             "BRANDON": "\u2014",
@@ -9452,7 +9453,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9474,6 +9474,7 @@
             "JEN": "TB",
             "EMILY": "TB",
             "AUSTIN": "TB",
+            "NICK": "ATL",
             "BETHANY": "TB",
             "ANDI": "ATL",
             "BRANDON": "\u2014",
@@ -9487,7 +9488,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9509,6 +9509,7 @@
             "JEN": "MIA",
             "EMILY": "LAC",
             "AUSTIN": "LAC",
+            "NICK": "LAC",
             "BETHANY": "LAC",
             "ANDI": "MIA",
             "BRANDON": "\u2014",
@@ -9522,7 +9523,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9544,6 +9544,7 @@
             "JEN": "NO",
             "EMILY": "NO",
             "AUSTIN": "ARI",
+            "NICK": "NO",
             "BETHANY": "NO",
             "ANDI": "NO",
             "BRANDON": "\u2014",
@@ -9557,7 +9558,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9579,6 +9579,7 @@
             "JEN": "NE",
             "EMILY": "NE",
             "AUSTIN": "NE",
+            "NICK": "NE",
             "BETHANY": "NE",
             "ANDI": "NE",
             "BRANDON": "\u2014",
@@ -9592,7 +9593,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9614,6 +9614,7 @@
             "JEN": "CAR",
             "EMILY": "PIT",
             "AUSTIN": "CAR",
+            "NICK": "CAR",
             "BETHANY": "CAR",
             "ANDI": "PIT",
             "BRANDON": "\u2014",
@@ -9627,7 +9628,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9649,6 +9649,7 @@
             "JEN": "CLE",
             "EMILY": "CLE",
             "AUSTIN": "BAL",
+            "NICK": "CLE",
             "BETHANY": "CLE",
             "ANDI": "CLE",
             "BRANDON": "\u2014",
@@ -9662,7 +9663,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9684,6 +9684,7 @@
             "JEN": "LV",
             "EMILY": "LV",
             "AUSTIN": "LV",
+            "NICK": "LV",
             "BETHANY": "LV",
             "ANDI": "LV",
             "BRANDON": "\u2014",
@@ -9697,7 +9698,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9719,6 +9719,7 @@
             "JEN": "SF",
             "EMILY": "SF",
             "AUSTIN": "SF",
+            "NICK": "SF",
             "BETHANY": "SF",
             "ANDI": "SF",
             "BRANDON": "\u2014",
@@ -9732,7 +9733,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9754,6 +9754,7 @@
             "JEN": "JAX",
             "EMILY": "JAX",
             "AUSTIN": "JAX",
+            "NICK": "JAX",
             "BETHANY": "JAX",
             "ANDI": "JAX",
             "BRANDON": "\u2014",
@@ -9767,7 +9768,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9789,6 +9789,7 @@
             "JEN": "DET",
             "EMILY": "NYG",
             "AUSTIN": "DET",
+            "NICK": "DET",
             "BETHANY": "DET",
             "ANDI": "DET",
             "BRANDON": "\u2014",
@@ -9802,7 +9803,6 @@
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
             "LYDIA": "\u2014",
-            "NICK": "\u2014",
             "RICK": "\u2014",
             "TONY": "\u2014",
             "WESLEY": "\u2014"
@@ -9899,8 +9899,8 @@
             "predictedTotal": 47
           },
           "NICK": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "DET",
+            "predictedTotal": 46
           },
           "RICK": {
             "winner": "\u2014",
