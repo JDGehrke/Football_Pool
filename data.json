@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Friday @ 5:05pm",
+    "lastUpdated": "Friday @ 5:20pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9355,11 +9355,11 @@
           "game": "BUF @ DEN",
           "date": "2026-12-25T21:30Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "10",
           "homeScore": "6",
-          "awayPCT": "71.32",
-          "homePCT": "28.68"
+          "awayPCT": "68.75",
+          "homePCT": "31.25"
         },
         {
           "id": "401873143",
