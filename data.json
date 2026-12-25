@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Friday @ 1:20pm",
+    "lastUpdated": "Friday @ 1:35pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9320,11 +9320,11 @@
           "game": "GB @ CHI",
           "date": "2026-12-25T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "7",
+          "status": "Halftime",
+          "awayScore": "10",
           "homeScore": "7",
-          "awayPCT": "47.980000000000004",
-          "homePCT": "52.019999999999996"
+          "awayPCT": "52.18",
+          "homePCT": "47.82"
         },
         {
           "id": "401873142",
