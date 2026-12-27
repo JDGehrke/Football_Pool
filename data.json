@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 2:05pm",
+    "lastUpdated": "Sunday @ 2:20pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9497,9 +9497,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "23",
-          "homeScore": "6",
-          "awayPCT": "96.84",
-          "homePCT": "3.16"
+          "homeScore": "9",
+          "awayPCT": "96.06",
+          "homePCT": "3.94"
         },
         {
           "id": "401873150",
@@ -9530,11 +9530,11 @@
           "game": "LAC @ MIA",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "12",
+          "status": "End of Period",
+          "awayScore": "19",
           "homeScore": "10",
-          "awayPCT": "67.57",
-          "homePCT": "32.43"
+          "awayPCT": "85.5",
+          "homePCT": "14.499999999999998"
         },
         {
           "id": "401873148",
@@ -9567,9 +9567,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "16",
-          "homeScore": "21",
-          "awayPCT": "10.180000000000007",
-          "homePCT": "89.82"
+          "homeScore": "28",
+          "awayPCT": "3.1299999999999955",
+          "homePCT": "96.87"
         },
         {
           "id": "401873151",
@@ -9602,9 +9602,9 @@
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "0",
-          "homeScore": "24",
-          "awayPCT": "0.9099999999999966",
-          "homePCT": "99.09"
+          "homeScore": "31",
+          "awayPCT": "0.1600000000000108",
+          "homePCT": "99.83999999999999"
         },
         {
           "id": "401873144",
@@ -9636,10 +9636,10 @@
           "date": "2026-12-27T18:00Z",
           "winner": null,
           "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "7",
+          "awayScore": "10",
           "homeScore": "0",
-          "awayPCT": "87.64",
-          "homePCT": "12.36"
+          "awayPCT": "93.84",
+          "homePCT": "6.16"
         },
         {
           "id": "401873149",
@@ -9673,8 +9673,8 @@
           "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "6",
           "homeScore": "20",
-          "awayPCT": "6.730000000000004",
-          "homePCT": "93.27"
+          "awayPCT": "2.8299999999999983",
+          "homePCT": "97.17"
         },
         {
           "id": "401873152",
