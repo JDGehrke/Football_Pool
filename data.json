@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Sunday @ 1:20pm",
+    "lastUpdated": "Sunday @ 1:35pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9495,11 +9495,11 @@
           "game": "TB @ ATL",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "20",
-          "homeScore": "3",
-          "awayPCT": "95.72",
-          "homePCT": "4.279999999999999"
+          "homeScore": "6",
+          "awayPCT": "94.37",
+          "homePCT": "5.63"
         },
         {
           "id": "401873150",
@@ -9530,11 +9530,11 @@
           "game": "LAC @ MIA",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "12",
           "homeScore": "7",
-          "awayPCT": "70.32",
-          "homePCT": "29.68"
+          "awayPCT": "70.76",
+          "homePCT": "29.24"
         },
         {
           "id": "401873148",
@@ -9565,11 +9565,11 @@
           "game": "ARI @ NO",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
-          "awayScore": "13",
-          "homeScore": "14",
-          "awayPCT": "19.540000000000006",
-          "homePCT": "80.46"
+          "status": "Halftime",
+          "awayScore": "16",
+          "homeScore": "21",
+          "awayPCT": "18.89",
+          "homePCT": "81.11"
         },
         {
           "id": "401873151",
@@ -9600,11 +9600,11 @@
           "game": "NE @ NYJ",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "0",
-          "homeScore": "14",
-          "awayPCT": "14.490000000000009",
-          "homePCT": "85.50999999999999"
+          "homeScore": "17",
+          "awayPCT": "7.1200000000000045",
+          "homePCT": "92.88"
         },
         {
           "id": "401873144",
@@ -9635,11 +9635,11 @@
           "game": "CAR @ PIT",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "7",
           "homeScore": "0",
-          "awayPCT": "67.67",
-          "homePCT": "32.33"
+          "awayPCT": "80.52",
+          "homePCT": "19.48"
         },
         {
           "id": "401873149",
@@ -9670,11 +9670,11 @@
           "game": "CLE @ BAL",
           "date": "2026-12-27T18:00Z",
           "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "status": "Halftime",
           "awayScore": "6",
-          "homeScore": "10",
-          "awayPCT": "32.56999999999999",
-          "homePCT": "67.43"
+          "homeScore": "13",
+          "awayPCT": "26.99000000000001",
+          "homePCT": "73.00999999999999"
         },
         {
           "id": "401873152",
