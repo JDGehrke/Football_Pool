@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Saturday @ 10:05pm",
+    "lastUpdated": "Saturday @ 10:20pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9459,12 +9459,12 @@
           },
           "game": "WSH @ MIN",
           "date": "2026-12-27T01:00Z",
-          "winner": null,
-          "status": "\ud83d\udd34 Live \ud83d\udd34",
+          "winner": "WSH",
+          "status": "Final",
           "awayScore": "17",
           "homeScore": "10",
-          "awayPCT": "99.9",
-          "homePCT": "0.1"
+          "awayPCT": "100.0",
+          "homePCT": "0.0"
         },
         {
           "id": "401873146",
