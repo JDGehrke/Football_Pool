@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Monday @ 8:55pm",
+    "lastUpdated": "Monday @ 9:00pm",
     "currentWeek": "Week 16"
   },
   "hall_of_fame": [
@@ -9810,18 +9810,18 @@
           "game": "NYG @ DET",
           "date": "2026-12-29T01:15Z",
           "winner": null,
-          "status": "Halftime",
+          "status": "\ud83d\udd34 Live \ud83d\udd34",
           "awayScore": "0",
           "homeScore": "14",
-          "awayPCT": "5.670000000000002",
-          "homePCT": "94.33"
+          "awayPCT": "7.170000000000002",
+          "homePCT": "92.83"
         }
       ],
       "tiebreaker": {
         "game": "NYG @ DET",
-        "status": "Halftime",
-        "period": 2,
-        "clock": "0:00",
+        "status": "\ud83d\udd34 Live \ud83d\udd34",
+        "period": 3,
+        "clock": "13:57",
         "winner": null,
         "vegasTotal": 38.5,
         "actualTotalScore": 14,
