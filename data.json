@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Friday @ 3:05pm",
+    "lastUpdated": "Friday @ 3:11pm",
     "currentWeek": "Week 17"
   },
   "hall_of_fame": [
@@ -9926,6 +9926,7 @@
             "ELLY": "CIN",
             "JORDAN": "CIN",
             "NICK": "CIN",
+            "JIM": "CIN",
             "DAN": "CIN",
             "DEVIN": "BAL",
             "WESLEY": "BAL",
@@ -9942,7 +9943,6 @@
             "LYDIA": "CIN",
             "RICK": "CIN",
             "MADDIE": "CIN",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -9961,6 +9961,7 @@
             "ELLY": "JAX",
             "JORDAN": "JAX",
             "NICK": "JAX",
+            "JIM": "JAX",
             "DAN": "JAX",
             "DEVIN": "JAX",
             "WESLEY": "JAX",
@@ -9977,7 +9978,6 @@
             "LYDIA": "WSH",
             "RICK": "JAX",
             "MADDIE": "JAX",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -9996,6 +9996,7 @@
             "ELLY": "KC",
             "JORDAN": "KC",
             "NICK": "KC",
+            "JIM": "KC",
             "DAN": "KC",
             "DEVIN": "LAC",
             "WESLEY": "KC",
@@ -10012,7 +10013,6 @@
             "LYDIA": "KC",
             "RICK": "KC",
             "MADDIE": "KC",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10031,6 +10031,7 @@
             "ELLY": "NO",
             "JORDAN": "NO",
             "NICK": "ATL",
+            "JIM": "ATL",
             "DAN": "NO",
             "DEVIN": "ATL",
             "WESLEY": "NO",
@@ -10047,7 +10048,6 @@
             "LYDIA": "NO",
             "RICK": "ATL",
             "MADDIE": "ATL",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10066,6 +10066,7 @@
             "ELLY": "CLE",
             "JORDAN": "CLE",
             "NICK": "CLE",
+            "JIM": "CLE",
             "DAN": "CLE",
             "DEVIN": "CLE",
             "WESLEY": "CLE",
@@ -10082,7 +10083,6 @@
             "LYDIA": "IND",
             "RICK": "CLE",
             "MADDIE": "CLE",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10101,6 +10101,7 @@
             "ELLY": "NYG",
             "JORDAN": "DAL",
             "NICK": "NYG",
+            "JIM": "DAL",
             "DAN": "DAL",
             "DEVIN": "NYG",
             "WESLEY": "NYG",
@@ -10117,7 +10118,6 @@
             "LYDIA": "NYG",
             "RICK": "DAL",
             "MADDIE": "NYG",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10136,6 +10136,7 @@
             "ELLY": "PIT",
             "JORDAN": "TEN",
             "NICK": "PIT",
+            "JIM": "PIT",
             "DAN": "PIT",
             "DEVIN": "PIT",
             "WESLEY": "PIT",
@@ -10152,7 +10153,6 @@
             "LYDIA": "PIT",
             "RICK": "PIT",
             "MADDIE": "PIT",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10171,6 +10171,7 @@
             "ELLY": "BUF",
             "JORDAN": "BUF",
             "NICK": "BUF",
+            "JIM": "BUF",
             "DAN": "BUF",
             "DEVIN": "MIA",
             "WESLEY": "BUF",
@@ -10187,7 +10188,6 @@
             "LYDIA": "BUF",
             "RICK": "BUF",
             "MADDIE": "BUF",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10206,6 +10206,7 @@
             "ELLY": "MIN",
             "JORDAN": "NYJ",
             "NICK": "MIN",
+            "JIM": "MIN",
             "DAN": "MIN",
             "DEVIN": "MIN",
             "WESLEY": "NYJ",
@@ -10222,7 +10223,6 @@
             "LYDIA": "MIN",
             "RICK": "MIN",
             "MADDIE": "MIN",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10241,6 +10241,7 @@
             "ELLY": "LAR",
             "JORDAN": "LAR",
             "NICK": "LAR",
+            "JIM": "TB",
             "DAN": "LAR",
             "DEVIN": "LAR",
             "WESLEY": "TB",
@@ -10257,7 +10258,6 @@
             "LYDIA": "TB",
             "RICK": "LAR",
             "MADDIE": "LAR",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10276,6 +10276,7 @@
             "ELLY": "SEA",
             "JORDAN": "SEA",
             "NICK": "SEA",
+            "JIM": "CAR",
             "DAN": "SEA",
             "DEVIN": "SEA",
             "WESLEY": "SEA",
@@ -10292,7 +10293,6 @@
             "LYDIA": "CAR",
             "RICK": "SEA",
             "MADDIE": "SEA",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10311,6 +10311,7 @@
             "ELLY": "LV",
             "JORDAN": "LV",
             "NICK": "LV",
+            "JIM": "LV",
             "DAN": "LV",
             "DEVIN": "ARI",
             "WESLEY": "LV",
@@ -10327,7 +10328,6 @@
             "LYDIA": "ARI",
             "RICK": "LV",
             "MADDIE": "LV",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10346,6 +10346,7 @@
             "ELLY": "DET",
             "JORDAN": "CHI",
             "NICK": "CHI",
+            "JIM": "CHI",
             "DAN": "CHI",
             "DEVIN": "CHI",
             "WESLEY": "DET",
@@ -10362,7 +10363,6 @@
             "LYDIA": "CHI",
             "RICK": "DET",
             "MADDIE": "CHI",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10381,6 +10381,7 @@
             "ELLY": "SF",
             "JORDAN": "SF",
             "NICK": "SF",
+            "JIM": "SF",
             "DAN": "SF",
             "DEVIN": "PHI",
             "WESLEY": "SF",
@@ -10397,7 +10398,6 @@
             "LYDIA": "SF",
             "RICK": "SF",
             "MADDIE": "SF",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10416,6 +10416,7 @@
             "ELLY": "DEN",
             "JORDAN": "DEN",
             "NICK": "DEN",
+            "JIM": "DEN",
             "DAN": "DEN",
             "DEVIN": "DEN",
             "WESLEY": "DEN",
@@ -10432,7 +10433,6 @@
             "LYDIA": "DEN",
             "RICK": "NE",
             "MADDIE": "DEN",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10451,6 +10451,7 @@
             "ELLY": "GB",
             "JORDAN": "GB",
             "NICK": "GB",
+            "JIM": "GB",
             "DAN": "GB",
             "DEVIN": "GB",
             "WESLEY": "GB",
@@ -10467,7 +10468,6 @@
             "LYDIA": "GB",
             "RICK": "HOU",
             "MADDIE": "GB",
-            "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
           },
@@ -10535,8 +10535,8 @@
             "predictedTotal": 32
           },
           "JIM": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "GB",
+            "predictedTotal": 41
           },
           "JORDAN": {
             "winner": "GB",
