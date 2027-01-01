@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Thursday @ 11:50pm",
+    "lastUpdated": "Friday @ 10:37am",
     "currentWeek": "Week 17"
   },
   "hall_of_fame": [
@@ -9931,6 +9931,7 @@
             "WESLEY": "BAL",
             "BRANDON": "CIN",
             "TONY": "CIN",
+            "EMILY": "CIN",
             "HUNTER": "CIN",
             "ANDI": "CIN",
             "JEN": "CIN",
@@ -9941,7 +9942,6 @@
             "LYDIA": "CIN",
             "RICK": "CIN",
             "MADDIE": "CIN",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -9966,6 +9966,7 @@
             "WESLEY": "JAX",
             "BRANDON": "JAX",
             "TONY": "JAX",
+            "EMILY": "JAX",
             "HUNTER": "JAX",
             "ANDI": "JAX",
             "JEN": "JAX",
@@ -9976,7 +9977,6 @@
             "LYDIA": "WSH",
             "RICK": "JAX",
             "MADDIE": "JAX",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -9987,8 +9987,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "17.5",
-          "homePCT": "82.4"
+          "awayPCT": "17.6",
+          "homePCT": "82.3"
         },
         {
           "id": "401873158",
@@ -10001,6 +10001,7 @@
             "WESLEY": "KC",
             "BRANDON": "KC",
             "TONY": "KC",
+            "EMILY": "LAC",
             "HUNTER": "KC",
             "ANDI": "KC",
             "JEN": "KC",
@@ -10011,7 +10012,6 @@
             "LYDIA": "KC",
             "RICK": "KC",
             "MADDIE": "KC",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10022,8 +10022,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "77.5",
-          "homePCT": "22.3"
+          "awayPCT": "77.2",
+          "homePCT": "22.7"
         },
         {
           "id": "401873164",
@@ -10036,6 +10036,7 @@
             "WESLEY": "NO",
             "BRANDON": "NO",
             "TONY": "ATL",
+            "EMILY": "NO",
             "HUNTER": "NO",
             "ANDI": "ATL",
             "JEN": "NO",
@@ -10046,7 +10047,6 @@
             "LYDIA": "NO",
             "RICK": "ATL",
             "MADDIE": "ATL",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10057,8 +10057,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "63.4",
-          "homePCT": "36.3"
+          "awayPCT": "64.2",
+          "homePCT": "35.5"
         },
         {
           "id": "401873162",
@@ -10071,6 +10071,7 @@
             "WESLEY": "CLE",
             "BRANDON": "CLE",
             "TONY": "CLE",
+            "EMILY": "CLE",
             "HUNTER": "CLE",
             "ANDI": "CLE",
             "JEN": "CLE",
@@ -10081,7 +10082,6 @@
             "LYDIA": "IND",
             "RICK": "CLE",
             "MADDIE": "CLE",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10092,8 +10092,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "49.2",
-          "homePCT": "50.4"
+          "awayPCT": "49",
+          "homePCT": "50.6"
         },
         {
           "id": "401873165",
@@ -10106,6 +10106,7 @@
             "WESLEY": "NYG",
             "BRANDON": "NYG",
             "TONY": "NYG",
+            "EMILY": "NYG",
             "HUNTER": "NYG",
             "ANDI": "NYG",
             "JEN": "NYG",
@@ -10116,7 +10117,6 @@
             "LYDIA": "NYG",
             "RICK": "DAL",
             "MADDIE": "NYG",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10127,8 +10127,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "30.9",
-          "homePCT": "68.9"
+          "awayPCT": "30.6",
+          "homePCT": "69.2"
         },
         {
           "id": "401873166",
@@ -10141,6 +10141,7 @@
             "WESLEY": "PIT",
             "BRANDON": "PIT",
             "TONY": "PIT",
+            "EMILY": "PIT",
             "HUNTER": "PIT",
             "ANDI": "PIT",
             "JEN": "PIT",
@@ -10151,7 +10152,6 @@
             "LYDIA": "PIT",
             "RICK": "PIT",
             "MADDIE": "PIT",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10162,8 +10162,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "47.3",
-          "homePCT": "52.3"
+          "awayPCT": "47.5",
+          "homePCT": "52.1"
         },
         {
           "id": "401873161",
@@ -10176,6 +10176,7 @@
             "WESLEY": "BUF",
             "BRANDON": "BUF",
             "TONY": "BUF",
+            "EMILY": "BUF",
             "HUNTER": "BUF",
             "ANDI": "BUF",
             "JEN": "BUF",
@@ -10186,7 +10187,6 @@
             "LYDIA": "BUF",
             "RICK": "BUF",
             "MADDIE": "BUF",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10197,8 +10197,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "94.2",
-          "homePCT": "5.8"
+          "awayPCT": "94.1",
+          "homePCT": "5.9"
         },
         {
           "id": "401873163",
@@ -10211,6 +10211,7 @@
             "WESLEY": "NYJ",
             "BRANDON": "MIN",
             "TONY": "MIN",
+            "EMILY": "MIN",
             "HUNTER": "MIN",
             "ANDI": "NYJ",
             "JEN": "MIN",
@@ -10221,7 +10222,6 @@
             "LYDIA": "MIN",
             "RICK": "MIN",
             "MADDIE": "MIN",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10232,8 +10232,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "64.5",
-          "homePCT": "35.2"
+          "awayPCT": "64.4",
+          "homePCT": "35.3"
         },
         {
           "id": "401873159",
@@ -10246,6 +10246,7 @@
             "WESLEY": "TB",
             "BRANDON": "LAR",
             "TONY": "LAR",
+            "EMILY": "TB",
             "HUNTER": "LAR",
             "ANDI": "LAR",
             "JEN": "LAR",
@@ -10256,7 +10257,6 @@
             "LYDIA": "TB",
             "RICK": "LAR",
             "MADDIE": "LAR",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10267,8 +10267,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "59.1",
-          "homePCT": "40.6"
+          "awayPCT": "58.7",
+          "homePCT": "41"
         },
         {
           "id": "401873167",
@@ -10281,6 +10281,7 @@
             "WESLEY": "SEA",
             "BRANDON": "SEA",
             "TONY": "CAR",
+            "EMILY": "SEA",
             "HUNTER": "SEA",
             "ANDI": "SEA",
             "JEN": "CAR",
@@ -10291,7 +10292,6 @@
             "LYDIA": "CAR",
             "RICK": "SEA",
             "MADDIE": "SEA",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10302,8 +10302,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "62.4",
-          "homePCT": "37.3"
+          "awayPCT": "62.2",
+          "homePCT": "37.5"
         },
         {
           "id": "401873168",
@@ -10316,6 +10316,7 @@
             "WESLEY": "LV",
             "BRANDON": "LV",
             "TONY": "LV",
+            "EMILY": "ARI",
             "HUNTER": "LV",
             "ANDI": "LV",
             "JEN": "LV",
@@ -10326,7 +10327,6 @@
             "LYDIA": "ARI",
             "RICK": "LV",
             "MADDIE": "LV",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10337,8 +10337,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "71.4",
-          "homePCT": "28.4"
+          "awayPCT": "72.5",
+          "homePCT": "27.3"
         },
         {
           "id": "401873169",
@@ -10351,6 +10351,7 @@
             "WESLEY": "DET",
             "BRANDON": "CHI",
             "TONY": "DET",
+            "EMILY": "CHI",
             "HUNTER": "CHI",
             "ANDI": "CHI",
             "JEN": "CHI",
@@ -10361,7 +10362,6 @@
             "LYDIA": "CHI",
             "RICK": "DET",
             "MADDIE": "CHI",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10372,8 +10372,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "42.2",
-          "homePCT": "57.4"
+          "awayPCT": "42.6",
+          "homePCT": "57"
         },
         {
           "id": "401873170",
@@ -10386,6 +10386,7 @@
             "WESLEY": "SF",
             "BRANDON": "SF",
             "TONY": "SF",
+            "EMILY": "SF",
             "HUNTER": "SF",
             "ANDI": "SF",
             "JEN": "SF",
@@ -10396,7 +10397,6 @@
             "LYDIA": "SF",
             "RICK": "SF",
             "MADDIE": "SF",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10407,8 +10407,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "4.5",
-          "homePCT": "95.5"
+          "awayPCT": "4.6",
+          "homePCT": "95.4"
         },
         {
           "id": "401873157",
@@ -10421,6 +10421,7 @@
             "WESLEY": "DEN",
             "BRANDON": "DEN",
             "TONY": "DEN",
+            "EMILY": "DEN",
             "HUNTER": "DEN",
             "ANDI": "NE",
             "JEN": "DEN",
@@ -10431,7 +10432,6 @@
             "LYDIA": "DEN",
             "RICK": "NE",
             "MADDIE": "DEN",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10442,8 +10442,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "68.3",
-          "homePCT": "31.5"
+          "awayPCT": "68.7",
+          "homePCT": "31.1"
         },
         {
           "id": "401873171",
@@ -10456,6 +10456,7 @@
             "WESLEY": "GB",
             "BRANDON": "GB",
             "TONY": "GB",
+            "EMILY": "GB",
             "HUNTER": "GB",
             "ANDI": "GB",
             "JEN": "GB",
@@ -10466,7 +10467,6 @@
             "LYDIA": "GB",
             "RICK": "HOU",
             "MADDIE": "GB",
-            "EMILY": "\u2014",
             "JIM": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014"
@@ -10477,8 +10477,8 @@
           "status": "Scheduled",
           "awayScore": "0",
           "homeScore": "0",
-          "awayPCT": "39.5",
-          "homePCT": "60.2"
+          "awayPCT": "40.1",
+          "homePCT": "59.5"
         }
       ],
       "tiebreaker": {
@@ -10487,7 +10487,7 @@
         "period": 0,
         "clock": "0:00",
         "winner": null,
-        "vegasTotal": 40.5,
+        "vegasTotal": 41.5,
         "actualTotalScore": 0,
         "picks": {
           "ANDI": {
@@ -10519,8 +10519,8 @@
             "predictedTotal": 42
           },
           "EMILY": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "GB",
+            "predictedTotal": 45
           },
           "HENNIE": {
             "winner": "GB",
