@@ -2,7 +2,7 @@
   "metadata": {
     "title": "\ud83c\udfc8 Lynn Orser Memorial Football Pool \ud83c\udfc8",
     "subtitle": "2026 Live Dashboard",
-    "lastUpdated": "Thursday @ 5:50pm",
+    "lastUpdated": "Thursday @ 6:05pm",
     "currentWeek": "Week 17"
   },
   "hall_of_fame": [
@@ -9928,6 +9928,7 @@
             "DEVIN": "BAL",
             "WESLEY": "BAL",
             "BRANDON": "CIN",
+            "TONY": "CIN",
             "JEN": "CIN",
             "BETHANY": "CIN",
             "HENNIE": "CIN",
@@ -9943,8 +9944,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "BAL @ CIN",
           "date": "2027-01-01T01:15Z",
@@ -9963,6 +9963,7 @@
             "DEVIN": "JAX",
             "WESLEY": "JAX",
             "BRANDON": "JAX",
+            "TONY": "JAX",
             "JEN": "JAX",
             "BETHANY": "JAX",
             "HENNIE": "JAX",
@@ -9978,8 +9979,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "WSH @ JAX",
           "date": "2027-01-02T21:30Z",
@@ -9998,6 +9998,7 @@
             "DEVIN": "LAC",
             "WESLEY": "KC",
             "BRANDON": "KC",
+            "TONY": "KC",
             "JEN": "KC",
             "BETHANY": "KC",
             "HENNIE": "LAC",
@@ -10013,8 +10014,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "KC @ LAC",
           "date": "2027-01-03T01:00Z",
@@ -10033,6 +10033,7 @@
             "DEVIN": "ATL",
             "WESLEY": "NO",
             "BRANDON": "NO",
+            "TONY": "ATL",
             "JEN": "NO",
             "BETHANY": "NO",
             "HENNIE": "NO",
@@ -10048,8 +10049,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "NO @ ATL",
           "date": "2027-01-03T18:00Z",
@@ -10068,6 +10068,7 @@
             "DEVIN": "CLE",
             "WESLEY": "CLE",
             "BRANDON": "CLE",
+            "TONY": "CLE",
             "JEN": "CLE",
             "BETHANY": "IND",
             "HENNIE": "CLE",
@@ -10083,8 +10084,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "IND @ CLE",
           "date": "2027-01-03T18:00Z",
@@ -10103,6 +10103,7 @@
             "DEVIN": "NYG",
             "WESLEY": "NYG",
             "BRANDON": "NYG",
+            "TONY": "NYG",
             "JEN": "NYG",
             "BETHANY": "NYG",
             "HENNIE": "NYG",
@@ -10118,8 +10119,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "NYG @ DAL",
           "date": "2027-01-03T18:00Z",
@@ -10138,6 +10138,7 @@
             "DEVIN": "PIT",
             "WESLEY": "PIT",
             "BRANDON": "PIT",
+            "TONY": "PIT",
             "JEN": "PIT",
             "BETHANY": "TEN",
             "HENNIE": "PIT",
@@ -10153,8 +10154,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "PIT @ TEN",
           "date": "2027-01-03T18:00Z",
@@ -10173,6 +10173,7 @@
             "DEVIN": "MIA",
             "WESLEY": "BUF",
             "BRANDON": "BUF",
+            "TONY": "BUF",
             "JEN": "BUF",
             "BETHANY": "BUF",
             "HENNIE": "BUF",
@@ -10188,8 +10189,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "BUF @ MIA",
           "date": "2027-01-03T18:00Z",
@@ -10208,6 +10208,7 @@
             "DEVIN": "MIN",
             "WESLEY": "NYJ",
             "BRANDON": "MIN",
+            "TONY": "MIN",
             "JEN": "MIN",
             "BETHANY": "MIN",
             "HENNIE": "MIN",
@@ -10223,8 +10224,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "MIN @ NYJ",
           "date": "2027-01-03T18:00Z",
@@ -10243,6 +10243,7 @@
             "DEVIN": "LAR",
             "WESLEY": "TB",
             "BRANDON": "LAR",
+            "TONY": "LAR",
             "JEN": "LAR",
             "BETHANY": "LAR",
             "HENNIE": "LAR",
@@ -10258,8 +10259,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "LAR @ TB",
           "date": "2027-01-03T18:00Z",
@@ -10278,6 +10278,7 @@
             "DEVIN": "SEA",
             "WESLEY": "SEA",
             "BRANDON": "SEA",
+            "TONY": "CAR",
             "JEN": "CAR",
             "BETHANY": "CAR",
             "HENNIE": "CAR",
@@ -10293,8 +10294,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "SEA @ CAR",
           "date": "2027-01-03T18:00Z",
@@ -10313,6 +10313,7 @@
             "DEVIN": "ARI",
             "WESLEY": "LV",
             "BRANDON": "LV",
+            "TONY": "LV",
             "JEN": "LV",
             "BETHANY": "LV",
             "HENNIE": "LV",
@@ -10328,8 +10329,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "LV @ ARI",
           "date": "2027-01-03T21:05Z",
@@ -10348,6 +10348,7 @@
             "DEVIN": "CHI",
             "WESLEY": "DET",
             "BRANDON": "CHI",
+            "TONY": "DET",
             "JEN": "CHI",
             "BETHANY": "DET",
             "HENNIE": "DET",
@@ -10363,8 +10364,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "DET @ CHI",
           "date": "2027-01-03T21:25Z",
@@ -10383,6 +10383,7 @@
             "DEVIN": "PHI",
             "WESLEY": "SF",
             "BRANDON": "SF",
+            "TONY": "SF",
             "JEN": "SF",
             "BETHANY": "SF",
             "HENNIE": "SF",
@@ -10398,8 +10399,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "PHI @ SF",
           "date": "2027-01-03T21:25Z",
@@ -10418,6 +10418,7 @@
             "DEVIN": "DEN",
             "WESLEY": "DEN",
             "BRANDON": "DEN",
+            "TONY": "DEN",
             "JEN": "DEN",
             "BETHANY": "DEN",
             "HENNIE": "NE",
@@ -10433,8 +10434,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "DEN @ NE",
           "date": "2027-01-04T01:20Z",
@@ -10453,6 +10453,7 @@
             "DEVIN": "GB",
             "WESLEY": "GB",
             "BRANDON": "GB",
+            "TONY": "GB",
             "JEN": "GB",
             "BETHANY": "GB",
             "HENNIE": "GB",
@@ -10468,8 +10469,7 @@
             "JORDAN": "\u2014",
             "KENNY": "\u2014",
             "KENZIE": "\u2014",
-            "RICK": "\u2014",
-            "TONY": "\u2014"
+            "RICK": "\u2014"
           },
           "game": "HOU @ GB",
           "date": "2027-01-05T01:15Z",
@@ -10571,8 +10571,8 @@
             "predictedTotal": "\u2014"
           },
           "TONY": {
-            "winner": "\u2014",
-            "predictedTotal": "\u2014"
+            "winner": "GB",
+            "predictedTotal": 48
           },
           "WESLEY": {
             "winner": "GB",
